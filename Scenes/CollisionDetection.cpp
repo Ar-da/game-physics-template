@@ -6,6 +6,7 @@
 #include "CollisionDetection.h"
 #include <glm/gtx/string_cast.hpp>
 
+
 // tool data structures/functions called by the collision detection method, you can ignore the details here
 namespace collisionTools
 {
